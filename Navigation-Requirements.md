@@ -6,4 +6,5 @@
 *  Consistency: Site navigation will appear in the same location on every page of a site.
 *  Section Names of the site, especially as labeled in the navigation, will clearly state what lies behind them. 
 *  Limit the number of navigation buttons to (insert Skilled Hurricane’s ideal number here!) 
-    a)We will consider drop-down menus that break down top-level buttons into sub-sections.
+
+    *We will consider drop-down menus that break down top-level buttons into sub-sections.
