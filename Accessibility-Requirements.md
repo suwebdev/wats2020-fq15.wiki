@@ -1,8 +1,8 @@
-#Description:
+###Description:
 
 The PDG Poetry Project site will be compliant with W3C WAI-ARIA and  Section 508
 
-#Requirements:
+###Requirements:
 
 Will provide an alternative text for images .
 
