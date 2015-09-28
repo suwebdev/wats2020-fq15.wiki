@@ -13,6 +13,8 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 **Requirements Documents:**
 
 * [[Server Requirements | server-requirements]]
+* [[User Profile Requirements | user-profile-requirements]]
+* [[Integration Requirements | integration-requirements]]
 
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
