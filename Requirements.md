@@ -24,3 +24,7 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 Please use the User Story Template to submit user stories and link them here.
 
 * [[View Public Website | user-story:-view-public-website]]
+* [[Login Capability | user-story:-login-capability]]
+* [[Save Favorite Poems | user-story:-save-favorite-poems]]
+* [[User Profile API | user-story:-user-profile-api]]
+* [[Google Analytics | user-story:-google-analytics]]
