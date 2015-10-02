@@ -28,3 +28,7 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Save Favorite Poems | user-story:-save-favorite-poems]]
 * [[User Profile API | user-story:-user-profile-api]]
 * [[Google Analytics | user-story:-google-analytics]]
+* [[Design Clarity | user-story:-design-clarity]]
+* [[Mobile Friendly | user-story:-mobile-friendly]]
+* [[Legibility | user-story:-legibility]]
+* [[Crediting Authors | user-story:-crediting-authors]]
