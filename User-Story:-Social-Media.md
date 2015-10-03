@@ -6,6 +6,6 @@ TBD
 
 ###Acceptance Criteria:
 
-    *User can share any individual poem.
+   *User can share any individual poem.
 
-    *User can share the whole site.
+   *User can share the whole site.
