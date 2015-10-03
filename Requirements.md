@@ -32,3 +32,6 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Mobile Friendly | user-story:-mobile-friendly]]
 * [[Legibility | user-story:-legibility]]
 * [[Crediting Authors | user-story:-crediting-authors]]
+* [[Audio | user-story:-audio]]
+* [[Social-Media | user-story:-social-media]]
+* [[Distinguishing-Content | user-story:-distinguishing-content]]
