@@ -39,4 +39,4 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Navigation-Menu | User-Story:-Navigaton-Menu]]
 * [[Poem-Ranking | User-Story:-Poem-Ranking]]
 * [[Poem-Search-By-Category | User-Story:-Poem-Search-by-Category]]
-* [[Poem-Search-By-Category | User-Story:-Poem-Search-by-Category]]
+* [[Poem-Search-By-Category | User-Story:-Poem-Search-by-Title]]
