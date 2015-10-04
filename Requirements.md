@@ -36,3 +36,4 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Social-Media | user-story:-social-media]]
 * [[Distinguishing-Content | user-story:-distinguishing-content]]
 * [[Animation | user-story:-animation]]
+* [[Navigation-Menu | User-Story:-Navigaton-Menu]]
