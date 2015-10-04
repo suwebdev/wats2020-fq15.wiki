@@ -1,4 +1,4 @@
-**Story: **  As a user, I want to use an intuitive menu, so that I can navigate around the magazine no matter my location within the site.
+**Story:**  As a user, I want to use an intuitive menu, so that I can navigate around the magazine no matter my location within the site.
 
 **Estimated Size:** size
 
