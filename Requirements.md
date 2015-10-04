@@ -1,4 +1,4 @@
-Welcome to the Requirements hub!
+``Welcome to the Requirements hub!
 
 This page contains all the information you need about getting into the project. You can access all of the requirements documentation from this page.
 
@@ -35,4 +35,5 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Audio | user-story:-audio]]
 * [[Social-Media | user-story:-social-media]]
 * [[Distinguishing-Content | user-story:-distinguishing-content]]
+* [[Navigation | user-story:-navigation]]
 * [[Animation | user-story:-animation]]
