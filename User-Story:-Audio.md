@@ -1,5 +1,5 @@
 ###Story:   
-As a User, I want to hear the poems, so I can enjoy the poems without reading.
+As a User, I want to access pre-recorded audio of the  the poems, so I can listen to the poems being read to me.
 
 ###Estimated Size: 
 TBD
