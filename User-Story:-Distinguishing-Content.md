@@ -1,5 +1,5 @@
 ###Story: 
-As a User, I want to see full poems, so I can distinguish them from others.
+As a User, I want to expand poems, so I can distinguish them from others.
 ###Estimated Size: 
 TBD
 ###Acceptance Criteria:
