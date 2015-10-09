@@ -1,7 +1,7 @@
 ###Story: 
 As a User, I want to expand poems, so I can distinguish them from others.
 ###Estimated Size: 
-TBD
+Sm
 ###Acceptance Criteria:
  * Font sizing is browser zoom friendly so the user can isolate, and/or enlarge poems when clicked.
 
