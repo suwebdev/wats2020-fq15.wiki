@@ -1,6 +1,6 @@
 **Story:** As a user I need to easily know the identity of the creator of content so I can explore and appreciate more of their work.
 
-**Estimated Size:** TBD
+**Estimated Size:** Sm
 
 **Acceptance Criteria:**
 * Poem authors, image creators, and video sources are noted and linked under the title of each piece.
