@@ -1,6 +1,6 @@
 **Story:** As a user I need text to aid in readability and legibility, not hinder it, so I can read with ease online.
 
-**Estimated Size:** TBD
+**Estimated Size:** Sm
 
 **Acceptance Criteria:**
 * Text line height is always around 150% to 200% of text size
