@@ -1,6 +1,6 @@
 **Story:** As a user I need to access poems on the site and my user profile with my mobile phone.
 
-**Estimated Size:** TBD
+**Estimated Size:** Md
 
 **Acceptance Criteria:**
 * Site build utilizes a grid system that is responsive to a variety of screen sizes
