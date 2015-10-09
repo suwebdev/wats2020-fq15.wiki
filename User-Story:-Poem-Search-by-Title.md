@@ -5,5 +5,6 @@
 **Acceptance Criteria:**
 
 **List of acceptance criteria.**
-* When the user enters any number or letter in the search bar, the corresponding poem(s) that begins with that number or letter will load. 
-* Poems are searchable by title and author
+
+**List of acceptance criteria.**
+* A search bar will be created that allows user to type in letters or words.  The corresponding poem(s) that begins with that number or letter will load. 
