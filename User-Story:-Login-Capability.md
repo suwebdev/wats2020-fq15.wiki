@@ -1,6 +1,6 @@
 **Story:** As a user, I want to be able to login to the site with a username and password, so that I can access personalized content.
 
-**Estimated Size:**  ???
+**Estimated Size:**  Md
 
 **Acceptance Criteria:**  
 
