@@ -1,4 +1,4 @@
-**Story:** As a user I need to access the site content and my user profile just as easily on mobile as on a computer.
+**Story:** As a user I need to access poems on the site and my user profile with my mobile phone.
 
 **Estimated Size:** TBD
 
@@ -8,3 +8,4 @@
 * Links, buttons, and navigation are easily recognizable large enough to be accessible on a touch interface. 
 * Links do not rely on mouse hover effects for visibility.
 * Ensure color is not used as the sole method of conveying content or distinguishing visual elements.
+* User profile login is accessible on mobile version of site.
