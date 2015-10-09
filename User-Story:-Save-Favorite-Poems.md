@@ -1,6 +1,6 @@
 **Story:** As a user, I want to be able to save my favorite poems, so that I can view them again       during future visits.  
 
-**Estimated Size:** ???  
+**Estimated Size:** Sm  
 
 **Acceptance Criteria:**  
 
