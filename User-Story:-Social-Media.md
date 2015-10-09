@@ -1,8 +1,7 @@
 ###Story: 
 As a User, I want to have social media links, so I can share with others.
 
-###Estimated Size: 
-TBD
+###Estimated Size: Sm
 
 ###Acceptance Criteria:
 
