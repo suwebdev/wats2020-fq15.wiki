@@ -1,6 +1,6 @@
 **Story:** As a user, I want to search for poems by title, so that I can easily find specific content.
 
-**Estimated Size: Md
+**Estimated Size:** Md
 
 **Acceptance Criteria:**
 
