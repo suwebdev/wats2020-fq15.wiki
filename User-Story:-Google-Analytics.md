@@ -1,6 +1,6 @@
 **Story:** As a developer, I want to be able to track user behavior on our site, so that I can improve the user experience as necessary.  
 
-**Estimated Size:** ???  
+**Estimated Size:** Sm  
 
 **Acceptance Criteria:**  
 
